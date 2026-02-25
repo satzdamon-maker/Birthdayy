@@ -1,0 +1,75 @@
+.birthday-container {
+  height: 100vh;
+  width: 100%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  /* Background Image */
+  background-image: url("https://i.pinimg.com/736x/73/3a/3c/733a3ca2a38503b3bc609e67e39ea72c.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+.birthday-title {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.birthday-image {
+  width: 250px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.birthday-audio {
+  margin-bottom: 20px;
+}
+@keyframes floatHearts {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-800px);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* =========================
+   WINE RED GLASS MESSAGE
+========================= */
+
+.birthday-message {
+  width: 600px;
+  padding: 18px;
+  margin-top: 20px;
+
+  background: rgba(128, 0, 32, 0.35); /* Wine red glass */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  box-shadow: 0 8px 25px rgba(128, 0, 32, 0.4);
+  text-align: center;
+}
+
+.birthday-message p {
+  color: white;
+  font-size: 14px;
+  margin: 6px 0;
+  line-height: 1.4;
+}
